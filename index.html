@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Portfolio</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        
+        <header class="navbar">
+            <h2 class="logo">Hopz</h2>
+
+            <nav class="menu">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#project">Project</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <div class="hero" id="home">
+            <h1>Ilham Web Developer</h1>
+            <p>Saya sedang belajar menjadi Frontend Developer.</p>
+
+            <a href="#project" class="btn">Lihat Project</a>
+        </div>
+
+        <section class="section hidden" id="about">
+            <h2>Tentang Saya</h2>
+            <button onclick="toggleAbout()">Lihat Tentang Saya</button>
+            <p id="deskripsi">Saya sedang belajar membuat website modern.</p>
+        </section>
+
+        <section class="section hidden" id="project">
+            <h2>Project</h2>
+
+            <button onclick="toggleProject()">Lihat Project</button>
+
+            <div class="grid">
+                <div class="card" id="card1">
+                    <h3>Website Pertama</h3>
+                    <p>Project pertama saya.</p>
+                    <a href="#" class="btn" onclick="bukaModal('Website Pertama', 'Project pertama saya membuat website menggunakan HTML dan CSS')">Lihat</a>
+                </div>
+
+                <div class="card">
+                    <h3>Game Project</h3>
+                    <p>Game Smart Delivery</p>
+                    <a href="#" class="btn" onclick="bukaModal('Game Project', 'Game Smart Delivery adalah game yang saya buat menggunakan Unity')">Lihat</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section contact hidden" id="contact">
+            <h2>Contact</h2>
+            <a href="https://instagram.com/wrethopz" target="_blank">Instagram</a>
+            <a href="mailto:wrethop@gmail.com">Email</a>
+        </section>
+
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="tutupModal()">&times;</span>
+                <h2 id="modalTitle">Project</h2>
+                <p id="modalDesc">Deskripsi Project</p>
+            </div>
+        </div>
+
+        <button onclick="toggleMode()" id="tampilan">Dark Mode</button>
+
+        <footer class="footer">
+            <p>2026 Ilham Web Developer</p>
+        </footer>
+
+
+
+        <script src="script.js"></script>
+    </body>
+</html>
